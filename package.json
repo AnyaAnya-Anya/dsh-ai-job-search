@@ -1,0 +1,19 @@
+{
+  "name": "dsh-ai-job-search",
+  "version": "0.1.0",
+  "description": "Evidence-based job fit, targeted drafts, and independent review for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./host.js",
+    "./reviewer-policy": "./reviewer-policy.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["host.js", "reviewer-policy.js", "cordis.patch.yml", "icon.svg", "locale/", "skills/", "examples/", "NOTICE"],
+  "engines": { "dsh": "0.2.2-rc.3", "node": ">=22 <25" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["dsh-plugin", "job-search", "resume", "cover-letter"],
+  "scripts": { "test": "node --test test/*.test.js" }
+}

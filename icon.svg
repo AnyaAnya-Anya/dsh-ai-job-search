@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Application checklist">
+  <path d="M13 8.5A2.5 2.5 0 0 1 15.5 6h5A2.5 2.5 0 0 1 23 8.5V11H13z" fill="#378F85"/>
+  <rect x="8" y="10" width="20" height="21" rx="3" fill="none" stroke="#378F85" stroke-width="2"/>
+  <path d="m12 19 2 2 3.5-4M19.5 19H24M19.5 24H24" fill="none" stroke="#12645B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

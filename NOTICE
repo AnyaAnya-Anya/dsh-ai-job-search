@@ -1,0 +1,6 @@
+Independent DSH adaptation of ai-job-search.
+Upstream: https://github.com/ai-job-search-dev/ai-job-search
+Reference commit: 937bbf926e5f0f2e9f805dc45445f6be275336f4
+Upstream MIT copyright (c) 2026 Mads Lorentzen. See LICENSE.
+This adaptation reimplements the profile, fit, drafting and independent review
+flow; it does not ship or execute the original project's scripts or connectors.
